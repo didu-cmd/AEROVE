@@ -1,0 +1,6 @@
+{
+  "name": "Aerové Labs",
+  "description": "Premium automotive showcase and bespoke customization studio for Aerové Motors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
